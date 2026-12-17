@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cargo Receiving Lab</title>
+  <link rel="stylesheet" href="dock.css">
+  <script defer src="receiving.js"></script>
+  <script defer src="desk.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="#097769" d="M1 8 16 0 31 8 16 16Z"/>
+          <path fill="#142f48" d="M1 10 15 18V32L1 24ZM31 10 17 18V32L31 24Z"/>
+          <path stroke="#fff" stroke-width="3" fill="none" d="M8 4 23 12V19"/>
+        </svg>
+        Cargo Receiving Lab
+      </div>
+      <span class="offline">Offline demo</span>
+      <button id="reset" type="button">
+        <svg width="16" height="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+          <path d="M3 2v6h6M3 8a7 7 0 1 1 0 5"/>
+        </svg>
+        Reset demo
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="overview" aria-labelledby="title">
+      <p class="eyebrow">Dock 03 &nbsp; / &nbsp; Load MIA-482</p>
+      <h1 id="title">Inbound receiving</h1>
+      <dl>
+        <div><dt>Pallets</dt><dd id="count">0</dd></div>
+        <div><dt>Pieces</dt><dd id="pieces">0</dd></div>
+        <div><dt>Weight (kg)</dt><dd id="weight">0</dd></div>
+      </dl>
+    </section>
+    <noscript>This demo needs JavaScript to record scans.</noscript>
+    <div class="desk">
+      <section class="panel scanner">
+        <h2>
+          <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#08756b" stroke-width="1.8" aria-hidden="true">
+            <path d="M2 8V3h5m10 0h5v5m0 8v5h-5m-10 0H2v-5m4-9v10m4-10v10m3-10v10m5-10v10"/>
+          </svg>
+          Scan a pallet
+        </h2>
+        <form>
+          <label>Pallet ID<input name="pallet" autocomplete="off" spellcheck="false" required></label>
+          <label>Pieces<input name="pieces" inputmode="numeric" autocomplete="off" required></label>
+          <label>Weight (kg)<input name="kg" inputmode="decimal" autocomplete="off" required></label>
+          <button type="submit">Record scan</button>
+        </form>
+        <div id="feedback" role="status" aria-atomic="true"></div>
+        <div class="samples">
+          <h3>Try a sample scan</h3>
+          <p>Watch the totals as you repeat or change the last accepted pallet.</p>
+          <div class="actions">
+            <button id="new" type="button">New pallet</button>
+            <button id="replay" type="button">Repeat</button>
+            <button id="conflict" type="button">Conflict</button>
+          </div>
+        </div>
+      </section>
+      <div class="records">
+        <section class="panel register">
+          <div class="heading">
+            <h2 id="register-title">Pallet register</h2>
+            <strong id="pending"></strong>
+          </div>
+          <table aria-labelledby="register-title">
+            <thead><tr><th>Pallet ID</th><th>Pieces</th><th>Kg</th><th>Storage bin</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </section>
+        <section class="panel history">
+          <div class="heading"><h2>Activity log</h2><span>Latest first</span></div>
+          <ol reversed></ol>
+        </section>
+      </div>
+    </div>
+    <footer>Sample data only. Changes stay in this tab until you reset or reload.</footer>
+  </main>
+</body>
+</html>
