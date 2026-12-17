@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" fill="none">
+  <defs>
+    <g id="wheel">
+      <circle r="21" fill="#0a2034" stroke="#8bd3ca" stroke-width="2"/>
+      <circle r="12" fill="#357480"/>
+      <circle r="6" fill="#a4e4da"/>
+    </g>
+    <g id="carton" stroke="#102b43" stroke-width="2.5" stroke-linejoin="round">
+      <rect width="54" height="43" rx="3" fill="#77d9c4"/>
+      <path d="M21 0H33V13L27 10 21 13Z" fill="#ddfff2" stroke="none"/>
+      <path d="M7 32h13m-13 4h8" stroke-width="1.6"/>
+      <path d="M44 25v11m-4-7 4-4 4 4" stroke-width="1.6"/>
+    </g>
+  </defs>
+  <circle cx="326" cy="99" r="86" fill="#16374e"/>
+  <g stroke="#32586d" stroke-width="1.4">
+    <path d="M11 158h423M0 167h394m-373 8h368M106 32l46 105H57Zm-2 5L69 133m82 4L107 22l-54 115M21 68h176l-7 7H25Zm0 0 86-46 89 46M65 69l42-47 37 47M39 75v33m12-33v33M35 109h20v6H35Z"/>
+    <path d="M13 130h58v28H13zm7 5v19m10-19v19m10-19v19m10-19v19m10-19v19m270 4v-53h93v53m-60-53V77h42v28m-30-20v14m10-14v14m10-14v14m-1 24h29m-15 5v11m8-11v11"/>
+    <path d="M383 45h35m-49 7h20M31 37h27m113 5h35m-20 6h38"/>
+  </g>
+  <path d="M41 184h379m-351 7h54m189 7h65m-280 6h36m247-13h24" stroke="#509892" stroke-width="2"/>
+  <use href="#carton" x="81" y="116"/>
+  <use href="#carton" x="135" y="116"/>
+  <use href="#carton" x="81" y="73"/>
+  <use href="#carton" x="135" y="73"/>
+  <rect x="76" y="160" width="118" height="8" rx="2" fill="#b1eee0"/>
+  <g stroke="#bee5ed" stroke-width="5" stroke-linejoin="round">
+    <path d="M83 172h120V48h9v113h29"/>
+    <path d="M221 116V46h73l25 71m-32-71 19 71"/>
+  </g>
+  <path d="M218 51h71l19 62h-90Z" fill="#3f95a3" fill-opacity=".22"/>
+  <path d="M244 57l-16 23m27-23-27 40" stroke="#97e1dc" stroke-width="2"/>
+  <path d="M245 114l-12-24m-6 4 13-8m31 10h-12v15h30V75h-10l-4 21Z" fill="#306478" stroke="#88c2cb" stroke-width="3"/>
+  <path d="M215 46h83" stroke="#ffbe63" stroke-width="9" stroke-linecap="round"/>
+  <path d="M281 38v-7q0-7 6-7t6 7v7" fill="#ffbe63"/>
+  <path d="M287 12v6m-15 0 5 5m25-5-5 5" stroke="#ffbe63" stroke-width="2" stroke-linecap="round"/>
+  <path d="M212 115h39l16 25h32l14-31h33q15 0 15 15v32q0 10-11 10H212Z" fill="#ffbb5e" stroke="#102b43" stroke-width="3"/>
+  <path d="M268 153h26m26-31h28m-28 7h28" stroke="#885422" stroke-width="3"/>
+  <rect x="348" y="138" width="15" height="7" rx="2" fill="#f37b53"/>
+  <use href="#wheel" x="239" y="161"/>
+  <use href="#wheel" x="331" y="161"/>
+</svg>

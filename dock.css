@@ -1,0 +1,141 @@
+:root {
+  --ink: #102b43;
+  --muted: #506579;
+  --teal: #076a60;
+  --mint: #e5f7f1;
+  --amber: #8c4a09;
+  --line: #d9e2e9;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  color: var(--ink);
+  background: #f2f6f8;
+  font: 100%/1.45 'Segoe UI', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+* { box-sizing: border-box; }
+body, p, dl, dd, h1, h2, h3, ol { margin: 0; }
+.wrap { width: min(1130px, 92%); margin-inline: auto; }
+header { background: white; border-bottom: 1px solid var(--line); }
+.bar, .brand, .heading, h2, button { display: flex; align-items: center; gap: 10px; }
+.bar { min-height: 74px; gap: 22px; }
+.brand { font-size: 1.15rem; font-weight: 700; letter-spacing: -.035em; margin-right: auto; }
+.offline { color: var(--muted); font-size: .875rem; }
+.offline::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--teal);
+  margin-right: 7px;
+  border-radius: 50%;
+}
+.overview {
+  padding: 28px 36px 32px;
+  margin: 28px 0 22px;
+  border-radius: 16px;
+  color: white;
+  background: #102b43 url('dock.svg') right 4% center / auto 100% no-repeat;
+}
+.eyebrow {
+  color: #78e5ce;
+  font: 600 .81rem/1.3 var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+h1 { font-size: clamp(1.85rem, 4vw, 2.65rem); letter-spacing: -.045em; line-height: 1.2; margin: 6px 0 23px; }
+dl { display: flex; gap: clamp(18px, 5.4vw, 76px); }
+dt { color: #bfdaed; font-size: .9rem; }
+dd { font-size: 1.9rem; font-weight: 600; letter-spacing: -.03em; }
+.desk { display: grid; grid-template-columns: minmax(340px, .88fr) minmax(0, 1.6fr); gap: 22px; align-items: start; }
+.records { display: grid; gap: 22px; min-width: 0; }
+.panel { background: white; border: 1px solid var(--line); border-radius: 14px; min-width: 0; }
+.scanner { padding: 24px; }
+h2 { font-size: 1.2rem; letter-spacing: -.03em; }
+h3 { font-size: 1rem; }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 20px 0 12px; }
+label, input, select, button { font: 600 .875rem/1.35 'Segoe UI', system-ui, sans-serif; }
+input, select, button { border: 1px solid #b3c3cf; border-radius: 7px; background: white; color: var(--ink); }
+input { display: block; padding: 10px 12px; width: 100%; margin-top: 6px; font: 1rem/1.4 var(--mono); }
+button, select { cursor: pointer; min-height: 40px; }
+button { justify-content: center; padding: 8px 12px; }
+button:hover, select:hover { border-color: var(--teal); background: #f2fbf7; }
+:focus-visible { outline: 3px solid #177eae; outline-offset: 3px; }
+form > :first-child, form button { grid-column: 1 / -1; }
+form button { min-height: 46px; margin-top: 3px; background: var(--teal); color: white; border: 0; font-size: 1rem; }
+form button:hover { background: #034d47; }
+#feedback, #pending { color: var(--amber); background: #fff2dc; }
+#feedback { border-radius: 7px; padding: 12px; font-size: .875rem; overflow-wrap: anywhere; }
+#feedback:is([data-type="Ready"], [data-type="Received"], [data-type="Assigned"]),
+#pending[data-ready="true"] { background: var(--mint); color: var(--teal); }
+.samples { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.samples p, footer { color: var(--muted); font-size: .875rem; }
+.samples p { margin: 4px 0 13px; }
+.actions { display: flex; gap: 7px; flex-wrap: wrap; }
+.actions button { flex: auto; padding: 7px; }
+.heading { justify-content: space-between; padding: 19px 24px; }
+.heading span, #pending { font-size: .8rem; }
+#pending { padding: 4px 9px; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .93rem; }
+th, td { text-align: left; padding: 12px 8px; overflow-wrap: anywhere; border-top: 1px solid #e3eaee; }
+tr > :first-child { padding-left: 24px; width: 30%; }
+tr > :last-child { width: 26%; padding-right: 24px; }
+thead th { padding-block: 9px; color: var(--muted); background: #f5f8fa; font-size: .8rem; font-weight: 600; }
+tbody th, li b { font-family: var(--mono); }
+select { width: 100%; padding: 6px; min-height: 36px; font-weight: 500; }
+select:has(option:checked[value=""]) { color: var(--teal); border-color: #5caca3; }
+ol { list-style: none; padding: 0 24px 8px; }
+li {
+  display: grid;
+  grid-template-columns: 32px 82px 96px 1fr;
+  border-top: 1px solid #e3eaee;
+  gap: 8px;
+  align-items: baseline;
+  padding: 13px 0;
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+li span, .heading span { color: var(--muted); }
+li span:first-child { font: .8rem var(--mono); }
+li strong { color: var(--teal); }
+li[data-type="Duplicate"] strong { color: #356084; }
+li[data-type="Conflict"] strong { color: var(--amber); }
+footer { text-align: center; padding: 26px 0 36px; }
+@media (max-width: 980px) {
+  .overview { background-size: 43% auto; }
+  .scanner, .heading { padding: 18px; }
+  li { grid-template-columns: 32px 80px 1fr; gap: 3px 7px; }
+  li span:last-child { grid-column: 2 / -1; }
+  tr > :first-child { padding-left: 14px; }
+  tr > :last-child { padding-right: 14px; width: 28%; }
+}
+@media (max-width: 815px) {
+  .desk { grid-template-columns: minmax(0, 1fr); }
+  .offline { display: none; }
+  .bar { min-height: 64px; gap: 8px; }
+  .brand { font-size: 1rem; gap: 6px; }
+  .brand svg { width: 26px; }
+  .overview { margin: 18px 0; padding: 22px; background-position: right 1% center; }
+  dd { font-size: 1.6rem; }
+}
+@media (max-width: 600px) {
+  .overview { background-size: 122px auto; background-position: right 8px top; }
+  .eyebrow { font-size: .7rem; letter-spacing: .05em; }
+  h1 { width: 55%; font-size: 1.7rem; margin-bottom: 16px; }
+  dl { gap: 0; justify-content: space-between; }
+  dl div { min-width: 0; overflow-wrap: anywhere; }
+  dt, td, tbody th { font-size: .83rem; }
+  #reset { padding: 7px; gap: 5px; }
+  h2 { font-size: 1.08rem; }
+  .heading { flex-wrap: wrap; padding: 15px 14px; }
+  th, td { padding: 10px 3px; }
+  tr > :first-child { padding-left: 10px; }
+  tr > :last-child { padding-right: 9px; width: 29%; }
+  thead th { font-size: .75rem; }
+  ol { padding-inline: 14px; }
+  select { padding-inline: 3px; min-height: 44px; }
+  .desk, .records { gap: 16px; }
+}
+@media (max-width: 370px) {
+  #reset svg { display: none; }
+  .brand { font-size: .9rem; }
+  .overview { background-size: 90px auto; padding: 17px 14px; }
+}
