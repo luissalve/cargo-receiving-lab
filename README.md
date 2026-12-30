@@ -3,13 +3,13 @@
 <h1 align="center">Cargo Receiving Lab</h1>
 
 <p align="center">
-  <strong>Record a pallet once, even when its label gets scanned twice.</strong><br>
+  <strong>Investigate receiving discrepancies without altering accepted inventory.</strong><br>
   <a href="https://luissalve.github.io/cargo-receiving-lab/">Try the live demo</a> &nbsp;·&nbsp;
   <a href="./receiving.js">Receiving logic</a> &nbsp;·&nbsp;
   <a href="./tests/receiving.test.js">Tests</a>
 </p>
 
-A pallet arrives with 20 pieces weighing 145.5 kg. The warehouse team still needs to find a bin. If a second operator scans the label while the pallet waits, should the load gain another 145.5 kg?
+This warehouse receiving model separates the inventory register from the event log. The register holds the accepted quantities and storage assignments. The log preserves conflicting reports so a reviewer can reconstruct a discrepancy without changing inventory.
 
 [![The receiving desk shows two pallets, one waiting for a storage bin, and an activity log.](./assets/preview.png)](https://luissalve.github.io/cargo-receiving-lab/)
 
