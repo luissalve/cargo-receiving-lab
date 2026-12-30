@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/luissalve/luissalve/main/assets/miami.jpg" width="100%" alt="A sound wave merges into the Miami skyline, reflected in the water at night.">
+<a href="https://luissalve.github.io/cargo-receiving-lab/"><img src="./assets/cover.png" width="100%" alt="Cargo Receiving Lab"></a>
 
 <h1 align="center">Cargo Receiving Lab</h1>
 
