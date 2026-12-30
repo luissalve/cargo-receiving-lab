@@ -3,7 +3,7 @@
 <h1 align="center">Cargo Receiving Lab</h1>
 
 <p align="center">
-  <strong>Record a pallet once, even when its label gets scanned twice.</strong><br>
+  <strong>Investigate receiving discrepancies without altering accepted inventory.</strong><br>
   <a href="https://luissalve.github.io/cargo-receiving-lab/">Try the live demo</a> &nbsp;·&nbsp;
   <a href="./receiving.js">Receiving logic</a> &nbsp;·&nbsp;
   <a href="./tests/receiving.test.js">Tests</a>
